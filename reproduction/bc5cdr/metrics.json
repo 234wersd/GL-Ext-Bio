@@ -1,0 +1,96 @@
+{
+  "entity_metrics": {
+    "Chemical": {
+      "tp": 4890,
+      "fp": 1985,
+      "fn": 495,
+      "precision": 0.7112727272727273,
+      "recall": 0.9080779944289693,
+      "f1": 0.7977161500815662,
+      "support": 5385
+    },
+    "Disease": {
+      "tp": 3599,
+      "fp": 1741,
+      "fn": 825,
+      "precision": 0.6739700374531835,
+      "recall": 0.8135171790235082,
+      "f1": 0.7371978697255224,
+      "support": 4424
+    }
+  },
+  "micro_metrics": {
+    "tp": 8489,
+    "fp": 3726,
+    "fn": 1320,
+    "precision": 0.6949652067130577,
+    "recall": 0.8654297074115608,
+    "f1": 0.7708863058481656,
+    "support": 9809
+  },
+  "macro_metrics": {
+    "precision": 0.6926213823629555,
+    "recall": 0.8607975867262387,
+    "f1": 0.7674570099035443,
+    "support": 2
+  },
+  "accuracy": 0.4501,
+  "total_samples": 5865,
+  "config": {
+    "author_commit": "f295279fdc1e8937e66044358871de43bffee529",
+    "model": "Ihor/gliner-biomed-large-v1.0",
+    "model_revision": "f79771210ab2111a2081ef31620fdb7342f602e9",
+    "encoder": "uni",
+    "dataset": "tner/bc5cdr",
+    "dataset_revision": "564118257f090b2592b7b1607ec60f40948acf1c",
+    "split": "test",
+    "label_revision": "f68cdc7",
+    "tag_ids": {
+      "O": 0,
+      "B-Chemical": 1,
+      "B-Disease": 2,
+      "I-Disease": 3,
+      "I-Chemical": 4
+    },
+    "entity_types": [
+      "Chemical",
+      "Disease"
+    ],
+    "source_rows": 5865,
+    "evaluated_chunks": 5865,
+    "gold_entities": {
+      "Chemical": 5385,
+      "Disease": 4424
+    },
+    "chunk_tokenizer": "microsoft/deberta-v3-large",
+    "chunk_tokenizer_revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+    "chunk_max_length": 512,
+    "threshold": 0.5,
+    "batch_size": 1,
+    "matching": "lenient_overlap_same_type",
+    "flat_ner": false,
+    "multi_label": false,
+    "python": "3.10.20",
+    "packages": {
+      "torch": "2.6.0+cu124",
+      "transformers": "4.52.3",
+      "gliner": "0.2.21",
+      "datasets": "3.4.1"
+    },
+    "device": "cuda:0",
+    "gpu": "NVIDIA RTX A6000",
+    "model_parameters": 477981696,
+    "model_max_length": 1024
+  },
+  "timing": {
+    "model_load_seconds": 13.051680397009477,
+    "inference_and_decoding_seconds": 321.46526076097507,
+    "peak_torch_allocated_mib": 1909.07373046875,
+    "peak_torch_reserved_mib": 1986.0
+  },
+  "paper_comparison": {
+    "paper_table_2_micro_f1_pct": 77.09,
+    "observed_micro_f1_pct": 77.0886,
+    "difference_percentage_points": -0.0014
+  }
+}

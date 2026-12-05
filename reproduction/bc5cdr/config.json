@@ -1,0 +1,46 @@
+{
+  "author_commit": "f295279fdc1e8937e66044358871de43bffee529",
+  "model": "Ihor/gliner-biomed-large-v1.0",
+  "model_revision": "f79771210ab2111a2081ef31620fdb7342f602e9",
+  "encoder": "uni",
+  "dataset": "tner/bc5cdr",
+  "dataset_revision": "564118257f090b2592b7b1607ec60f40948acf1c",
+  "split": "test",
+  "label_revision": "f68cdc7",
+  "tag_ids": {
+    "O": 0,
+    "B-Chemical": 1,
+    "B-Disease": 2,
+    "I-Disease": 3,
+    "I-Chemical": 4
+  },
+  "entity_types": [
+    "Chemical",
+    "Disease"
+  ],
+  "source_rows": 5865,
+  "evaluated_chunks": 5865,
+  "gold_entities": {
+    "Chemical": 5385,
+    "Disease": 4424
+  },
+  "chunk_tokenizer": "microsoft/deberta-v3-large",
+  "chunk_tokenizer_revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+  "chunk_max_length": 512,
+  "threshold": 0.5,
+  "batch_size": 1,
+  "matching": "lenient_overlap_same_type",
+  "flat_ner": false,
+  "multi_label": false,
+  "python": "3.10.20",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.52.3",
+    "gliner": "0.2.21",
+    "datasets": "3.4.1"
+  },
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000",
+  "model_parameters": 477981696,
+  "model_max_length": 1024
+}

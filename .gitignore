@@ -1,0 +1,16 @@
+/results/
+/gliner_bc5cdr_large_*/
+data/
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+nohup.out
+*.bin
+*.ckpt
+*.onnx
+*.pt
+*.pth
+*.safetensors
