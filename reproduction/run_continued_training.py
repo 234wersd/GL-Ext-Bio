@@ -21,7 +21,8 @@
 
 源验证的类别提示取自各自训练子集的最高频标签。窗口内的所有金标均计分，
 未出现在提示中的类别也计入召回分母。
-可以，意思很清楚。`mandatory to be unified` 有点生硬，`such as` 已经表示举例，后面可以省掉 `and so on`。更自然的写法是：
+
+目前暂时用了4000条医学语料和 1000条通用语料，如果偏小的话大家可以扩大样本数目再试试，因为我a部分目前改了公式但还没有跑训练所以不太确认效果。
 
 Feel free to adjust some training parameters such as the learning rate and weight decay to suit your module.
 The values listed here are shared defaults.
